@@ -39,8 +39,14 @@ Creating a NetBoot Image and Setting Up a NetBoot Server
 5. Type "y" to proceed.
 
 6. Go to `https://myhostname.local/webadmin` to access the NetBoot/SUS/LP server web application. Once the NetBoot/SUS/LP server is installed, it is recommended that you log in to the web application and change all usernames and passwords associated with the server. For more information, see [Accounts](../blob/UIChanges/Docs/accounts.md).
+```
+NEED TO CHANGE THIS RELATIVE LINK
+```
 
 ## Setting Up the NetBoot/SUS/LP Server as an Appliance
 To set up the NetBoot/SUS/LP server as an appliance, import the OVA file for the NetBoot/SUS/LP server into a virtualization software product. This creates an Ubuntu VM with running SMB and AFP shares. The first time you power on the VM, a page displaying the URL for the NetBoot/SUS/LP server web application appears.
 
 Once the NetBoot/SUS/LP server is set up as an appliance, it is recommended that you log in to the web application and change all usernames and passwords associated with the server. For more information, see [Accounts](../blob/UIChanges/Docs/accounts.md).
+```
+NEED TO CHANGE THIS RELATIVE LINK
+```
