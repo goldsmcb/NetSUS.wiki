@@ -13,17 +13,17 @@ NEED TO EDIT THESE LINKS
 
 ```
 
-### [Requirements and Installation](getting_started.md)
+#### [Requirements and Installation](getting_started.md)
 
-### [Software Update Server Management](sus.md)
+#### [Software Update Server Management](sus.md)
 
-### [NetBoot Server Management](netboot.md)
+#### [NetBoot Server Management](netboot.md)
 
-### [LDAP Proxy Management](ldap_proxy.md)
+#### [LDAP Proxy Management](ldap_proxy.md)
 
-### [Account Settings](accounts.md)
+#### [Account Settings](accounts.md)
 
-### [Additional Settings](settings.md)
+#### [Additional Settings](settings.md)
 
-### [Release History](release_history.md)
+#### [Release History](release_history.md)
 
