@@ -8,4 +8,4 @@ Unlike a standard SUS, the SUS hosted by the NetSUS/Boot/LP server allows you to
 
 ##Requirements and Installation
 
-[[Getting Started|Getting Started]]
+See [[Getting Started|Getting Started]]
