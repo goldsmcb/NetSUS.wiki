@@ -6,6 +6,24 @@ The NetSUS/Boot/LP server allows you to host an internal software update server 
 
 Unlike a standard SUS, the SUS hosted by the NetSUS/Boot/LP server allows you to control which updates should be installed on each computer in your organization. The NetSUS/Boot/LP server also installs a web application that can be used to easily manage your NetBoot server and/or SUS.
 
-##Requirements and Installation
+```
+NEED TO EDIT THESE LINKS
 
-See [[Getting Started|Getting Started]]
+
+
+```
+
+### [Requirements and Installation](getting_started.md)
+
+### [Software Update Server Management](sus.md)
+
+### [NetBoot Server Management](netboot.md)
+
+### [LDAP Proxy Management](ldap_proxy.md)
+
+### [Account Settings](accounts.md)
+
+### [Additional Settings](settings.md)
+
+### [Release History](release_history.md)
+
