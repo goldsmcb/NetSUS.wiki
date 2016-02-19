@@ -1,4 +1,4 @@
-# What is NetSUS?
+## What is NetSUS?
 
 The NetSUS/Boot/LP server allows you to host an internal software update server (SUS), a NetBoot server, and a LDAP Proxy server on the same Linux system.
 
